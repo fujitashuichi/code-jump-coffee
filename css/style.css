@@ -47,6 +47,7 @@ a {
     background-position: center;
     background-size: cover;
     margin-bottom: 20px;
+    filter: drop-shadow(0 0 0.75rem #000);
 }
 
 .site-title {
@@ -65,6 +66,7 @@ a {
 #header nav li a {
     color: #fff;
     font-size: 1.2rem;
+    filter: drop-shadow(0 0 0.5rem #000);
 }
 
 
@@ -116,13 +118,13 @@ a {
 
 #menu .flex #menu-left {
     width: 50%;
-    padding-right: 45px;
+    padding: 0 45px 0 15px;
     border-right: 1px solid #000;
 }
 
 #menu .flex #menu-right {
     width: 50%;
-    padding-left: 45px;
+    padding: 0 15px 0 45px;
 }
 
 #menu dl {
@@ -233,11 +235,13 @@ a {
     width: 100%;
     height: 400px;
     margin-bottom: 25px;
+    filter: grayscale(80%);
 }
 
 #location .info {
     font-size: 0.9rem;
     margin-bottom: 15px;
+    padding-left: 15px;
 }
 
 
@@ -247,4 +251,29 @@ a {
     padding: 10px 0;
     text-align: center;
     font-size: 0.75rem;
+}
+
+
+@media screen and (max-width: 720px) {
+    .flex {
+        flex-direction: column;
+    }
+
+    .flex > * {
+        width: 100%!important;
+        padding: 0 15px!important;
+    }
+
+    #main .section-header {
+        background-attachment: fixed;
+        /*
+            overflew-x: 画像のはみ出しが影響してレンダリングが遅れることがあったため、
+            はみ出しに対する処置を明記しておく
+        */
+        overflow-x: hidden;
+    }
+
+    #menu .flex #menu-left {
+        border-right: none;
+    }
 }
