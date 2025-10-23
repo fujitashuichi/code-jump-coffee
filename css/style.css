@@ -151,6 +151,71 @@ a {
     background-image: url("../img/about.jpg");
 }
 
+#about .flex {
+    margin-bottom: 25px;
+}
+
+#about-left, #about-right {
+    width: 50%;
+}
+
+#about-left > p,
+#about-right > p {
+    width: 100%;
+    height: 130px;
+    padding: 20px;
+    font-size: 0.9rem;
+    line-height: 1.5em;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+    line-clamp: 5;
+    overflow-y: hidden;
+    text-overflow: ellipsis;
+}
+
+.read-more-btn {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 15px 30px;
+    border: 1px solid #ff0000;
+    cursor: pointer;
+    z-index: 0;
+}
+.read-more-btn a {
+    z-index: 1;
+}
+.read-more-btn::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    width: calc(100% - 30px);
+    height: 50%;
+    background: #fff;
+    pointer-events: none;
+    z-index: -1;
+    transition: all 0.3s;
+}
+.read-more-btn::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: -1px;
+    width: calc(100% - 30px);
+    height: 50%;
+    background: #fff;
+    pointer-events: none;
+    z-index: -1;
+    transition: all 0.3s;
+}
+
+.read-more-btn:hover::before,
+.read-more-btn:hover::after {
+    background: none;
+}
+
     /* -------------------- location ---------------------- */
 
 #location .section-header {
