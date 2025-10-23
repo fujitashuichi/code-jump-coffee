@@ -15,6 +15,13 @@ img {
     object-fit: cover;
 }
 
+iframe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 0;
+}
+
 nav {
     list-style: none;
 }
@@ -220,4 +227,24 @@ a {
 
 #location .section-header {
     background-image: url("../img/location.jpg");
+}
+
+#google-map {
+    width: 100%;
+    height: 400px;
+    margin-bottom: 25px;
+}
+
+#location .info {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+
+/* ------------------------- footer ----------------------- */
+
+#copy-right {
+    padding: 10px 0;
+    text-align: center;
+    font-size: 0.75rem;
 }
